@@ -1,59 +1,37 @@
-# 👥 HR CV Format Bangladesh | এইচআর সিভি ফরম্যাট
+# HR CV Format Bangladesh — এইচআর সিভি ফরম্যাট
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-CV%20Format-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+HR ও অ্যাডমিন পদের CV-তে নিয়োগকর্তা দেখেন **recruitment, payroll, attendance management**-এর অভিজ্ঞতা আর **বাংলাদেশ শ্রম আইন**-এর জ্ঞান। এই গাইডে **HR CV format**-এর কাঠামো, নমুনা summary ও টিপস দেওয়া হলো।
 
-**HR CV Format Bangladesh** by **Easy CV BD** helps HR and admin job seekers make a professional CV with format guidance, sample summary lines, and tips in Bangla and English.
+👉 **[বিস্তারিত HR CV গাইড পড়ুন](https://easycvbd.com/blog/hr-cv-format-দিয়ে-এইচআর-চাকরির-জন্য-cv-লেখার-নিয়ম)** · [CV তৈরি করুন](https://easycvbd.com/resume)
 
-**এইচআর সিভি ফরম্যাট** — **Easy CV BD**-এর এই গাইড HR ও অ্যাডমিন চাকরিপ্রার্থীদের পেশাদার CV তৈরিতে ফরম্যাট নির্দেশনা, নমুনা সামারি লাইন ও টিপস বাংলা ও ইংরেজিতে দেয়।
+## CV-তে যা যা থাকবে
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code or full blog article.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড/পুরো ব্লগ আর্টিকেল নেই।
+- **ব্যক্তিগত তথ্য ও যোগাযোগ** — নাম, সচল মোবাইল ও professional email
+- **Career objective** — HR কাজের জন্য নির্দিষ্ট লক্ষ্য
+- **কাজের অভিজ্ঞতা** — recruitment, payroll, attendance, training ও employee relations; সংখ্যায় অর্জনসহ
+- **Skills** — বাংলাদেশ শ্রম আইন ও compliance, HRIS/HR software, MS Office ও Excel
+- **শিক্ষা** — HRM-এ BBA/MBA ও সংশ্লিষ্ট প্রশিক্ষণ
 
-## 🔗 Links / লিংক
+## নমুনা summary
 
-| Page | Link |
-|---|---|
-| 👥 Live HR CV Format Guide | https://easycvbd.com/blog/hr-cv-format-দিয়ে-এইচআর-চাকরির-জন্য-cv-লেখার-নিয়ম |
-| 📝 Make Your CV Free | https://easycvbd.com/resume |
-| 📰 All CV Tips Blog | https://easycvbd.com/blog.php |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+> HR executive experienced in recruitment, payroll support, attendance management, and employee relations.
 
-## 📋 CV Sections / সিভির অংশ
+নিজের অভিজ্ঞতার বছর ও নিয়োগের সংখ্যা যোগ করে বাক্যটি মানিয়ে নিন।
 
-| English | বাংলা |
-|---|---|
-| Personal information and contact | ব্যক্তিগত তথ্য ও যোগাযোগ |
-| Career objective for HR work | HR কাজের জন্য ক্যারিয়ার উদ্দেশ্য |
-| Work experience: recruitment, payroll, attendance, training | কাজের অভিজ্ঞতা: নিয়োগ, পে-রোল, হাজিরা, প্রশিক্ষণ |
-| Skills: Bangladesh labor law, HRIS, MS Office | দক্ষতা: বাংলাদেশ শ্রম আইন, HRIS, MS Office |
-| Education: BBA/MBA in HRM and training | শিক্ষা: HRM-এ BBA/MBA ও প্রশিক্ষণ |
+## ভালো HR CV-র টিপস
 
-## ✍️ Sample Summary / নমুনা সামারি
+- শ্রম আইন ও compliance জ্ঞান স্পষ্টভাবে উল্লেখ করুন
+- HR software ও Excel দক্ষতা যোগ করুন
+- নিয়োগের সংখ্যা ও অর্জন সংখ্যায় তুলে ধরুন
 
-| English | বাংলা |
-|---|---|
-| HR executive experienced in recruitment, payroll support, attendance management, and employee relations. | নিয়োগ, পে-রোল সাপোর্ট, হাজিরা ব্যবস্থাপনা ও কর্মী সম্পর্কের কাজে অভিজ্ঞ HR এক্সিকিউটিভ। |
+## সাধারণ প্রশ্ন
 
-## 💡 CV Tips / সিভি টিপস
+**HRM-এ ডিগ্রি না থাকলে?**
+অভিজ্ঞতা, শ্রম আইনের জ্ঞান ও HR প্রশিক্ষণ সামনে রাখুন।
 
-| English | বাংলা |
-|---|---|
-| Mention labor law and compliance knowledge. | শ্রম আইন ও কমপ্লায়েন্স জ্ঞান উল্লেখ করুন। |
-| Add HR software and Excel skills. | HR সফটওয়্যার ও Excel দক্ষতা যোগ করুন। |
-| Highlight recruitment numbers and achievements. | নিয়োগের সংখ্যা ও অর্জন তুলে ধরুন। |
+**CV তৈরি করব কোথায়?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে template বেছে সাজিয়ে PDF download করুন। আরও টিপস পাবেন [Easy CV BD blog](https://easycvbd.com/blog.php)-এ।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder — visit the live page above to see the guide. / স্ক্রিনশট প্লেসহোল্ডার — গাইডটি দেখতে উপরের লাইভ পেজে যান।
-
-## 🔑 Keywords / কিওয়ার্ড
-
-hr cv format bangladesh, hr resume bd, human resource cv, এইচআর সিভি ফরম্যাট, মানবসম্পদ সিভি, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, make your CV free on Easy CV BD. / হ্যাঁ, Easy CV BD-তে ফ্রি CV তৈরি করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Where is the full guide? / পুরো গাইড কোথায়? | On the live Easy CV BD blog page above. / উপরের লাইভ Easy CV BD ব্লগ পেজে। |
+*Easy CV BD — HR CV format, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
